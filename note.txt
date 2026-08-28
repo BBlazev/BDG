@@ -2,3 +2,7 @@ cd ~/Desktop/BDG/build
 rm -rf *
 cmake .. -DCMAKE_TOOLCHAIN_FILE=/home/bartol/vcpkg/scripts/buildsystems/vcpkg.cmake
 cmake --build .
+
+
+cmake -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+cmake --build build
