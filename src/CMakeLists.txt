@@ -1,4 +1,4 @@
-add_library(libbdg process.cpp)
+add_library(libbdg process.cpp pipe.cpp)
 add_library(bdg::libbdg ALIAS libbdg)
 
 set_target_properties(
