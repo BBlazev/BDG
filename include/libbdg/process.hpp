@@ -21,7 +21,6 @@ class process {
 	process() = delete;
 	process(const process&) = delete;
 	process& operator=(const process&) = delete;
-
 	~process();
 
 	process_state state() const {

@@ -6,7 +6,7 @@
 
 namespace bdg {
 class error : public std::runtime_error {
-  public:
+      public:
 	[[noreturn]]
 	static void send(const std::string& what) {
 		throw error(what);
@@ -17,7 +17,7 @@ class error : public std::runtime_error {
 		throw error(prefix + ": " + std::strerror(errno));
 	}
 
-  private:
+      private:
 	error(const std::string& what) : std::runtime_error(what) {}
 };
 } // namespace bdg
